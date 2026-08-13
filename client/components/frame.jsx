@@ -71,7 +71,7 @@ class Frame extends React.Component {
       }
       default: {
         // for every other commmand, update the answer in the state
-        this.setState({ question: this.state.question += value})
+        this.setState({ question: this.state.question + value})
         break;
       }
     }
